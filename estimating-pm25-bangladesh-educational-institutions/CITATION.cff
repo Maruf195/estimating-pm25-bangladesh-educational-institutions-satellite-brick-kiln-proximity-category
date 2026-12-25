@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper.
+title: >-
+  Estimating PM2.5 at educational institutions in Bangladesh using satellite
+  observations, brick-kiln proximity and kiln category
+type: software
+authors:
+  - {given-names: Maruf, family-names: Khan}
+  - {given-names: Abdur, family-names: Rouf}
+  - {given-names: Sami, family-names: Rashid}
+  - {given-names: Asif, family-names: Mahmud}
+  - {given-names: M Ashraful, family-names: Amin}
+  - {given-names: AKM Mahbubur, family-names: Rahman}
+repository-code: https://github.com/Maruf195/estimating-pm25-bangladesh-educational-institutions-satellite-brick-kiln-proximity-category
